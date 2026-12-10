@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%231d7a3a'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<script src="assets/daechang.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스타일 가이드 · DAECHANG PC · Mobile UI Redesign</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+<link rel="stylesheet" href="assets/pc.css">
+<link rel="stylesheet" href="assets/m.css">
+<link rel="stylesheet" href="assets/guide.css">
+</head>
+<body class="gd-body">
+<header class="sh">
+  <a class="sh-brand" href="index.html"><span class="sh-dot"></span><b>DAECHANG</b><span>Design Guide</span></a>
+  <nav class="sh-steps" aria-label="단계">
+    <a href="login.html"><i>1</i>로그인</a>
+    <a href="pc.html?scr=home"><i>2</i>공통 프레임</a>
+    <a href="pc.html?scr=work"><i>3</i>업무 화면</a>
+    <a href="m.html?s=home"><i>M</i>Mobile</a>
+    <a class="on" href="guide.html" aria-current="page"><i>4</i>스타일 가이드</a>
+  </nav>
+  <span class="sh-note">업데이트 후보 · 승인 전 · DevPack 디자인 가이드 v1.3 목차를 따름</span>
+</header>
+<div class="tb" role="toolbar" aria-label="보기 설정">
+  <div class="tb-g"><span class="tb-l">시안</span>
+    <div class="seg">
+      <button data-set="k:a"><b>A</b>White Green</button>
+      <button data-set="k:b"><b>B</b>Industrial Premium</button>
+      <button data-set="k:c"><b>C</b>Smart Manufacturing</button>
+    </div>
+  </div>
+  <div class="tb-g"><span class="tb-l">비교</span>
+    <div class="seg">
+      <button data-set="cmp:0">TO-BE 만</button>
+      <button data-set="cmp:1">AS-IS · TO-BE</button>
+    </div>
+  </div>
+  <span class="tb-sp"></span>
+  <span class="tb-l">값은 모두 assets/brand.js 토큰에서 읽는다 — 화면 시안과 같은 원본</span>
+</div>
+<div class="gd-wrap">
+  <nav class="gd-toc" id="toc" aria-label="목차"></nav>
+  <main class="gd-main" id="main"></main>
+</div>
+<div class="gd-probe scr pc asis" id="probe" aria-hidden="true"></div>
+<script src="assets/icons.js"></script>
+<script src="assets/brand.js"></script>
+<script src="assets/art.js"></script>
+<script src="assets/guide.js"></script>
+</body>
+</html>
